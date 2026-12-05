@@ -2,6 +2,9 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
+[![Issues](https://img.shields.io/github/issues/BioAIEvolu/aios-plugin-forma?style=flat-square)](https://github.com/BioAIEvolu/aios-plugin-forma/issues)
+[![Discussions](https://img.shields.io/github/discussions/BioAIEvolu/aios-plugin-forma?style=flat-square)](https://github.com/BioAIEvolu/aios-plugin-forma/discussions)
+
 `aios-plugin-forma` is the AIOS self-building DSH plugin (Bundle). Given a
 local source project, it scans the source, identifies reusable capabilities,
 generates candidate plugins from a reviewed selection, and exports a candidate
@@ -163,6 +166,13 @@ before any DSH command. Successful installs persist URL, final URL, version,
 digest and DSH result in `forma-install-record.json`. The concrete tag and
 SHA-256 for each release are recorded in the GitHub Release notes; see
 `RELEASING.md` for how they are produced.
+
+## Feedback and contributions
+
+- **Bugs and feature requests**: [GitHub Issues](https://github.com/BioAIEvolu/aios-plugin-forma/issues/new/choose) (Bug and Feature forms included)
+- **Usage questions and discussion**: [Discussions](https://github.com/BioAIEvolu/aios-plugin-forma/discussions)
+- **Contribution guide**: [CONTRIBUTING.md](CONTRIBUTING.md)
+- Remove tokens, credentials, private paths and personal data from logs, screenshots and examples before posting.
 
 ## Verification
 

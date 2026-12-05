@@ -2,6 +2,9 @@
 
 [English](README.md) | 简体中文
 
+[![Issues](https://img.shields.io/github/issues/BioAIEvolu/aios-plugin-forma?style=flat-square)](https://github.com/BioAIEvolu/aios-plugin-forma/issues)
+[![Discussions](https://img.shields.io/github/discussions/BioAIEvolu/aios-plugin-forma?style=flat-square)](https://github.com/BioAIEvolu/aios-plugin-forma/discussions)
+
 `aios-plugin-forma` 是 AIOS 的自构建 DSH 插件（Bundle）。给定一个本地源码项目，它能
 扫描源码、识别可复用的能力、从经过评审的选中项生成候选插件，并导出候选插件仓库——
 全程通过版本化的 `forma_*` DTO 工具完成。所有源码检查与候选生成工作都委托给由
@@ -123,6 +126,13 @@ npx --yes --package .\aios-plugin-forma-0.2.1.tgz aios-plugin-forma install `
 任何 DSH 命令执行前返回。安装成功后会持久化 URL、最终 URL、版本、摘要与 DSH 结果到
 `forma-install-record.json`。每个版本的固定 tag 与 SHA-256 记录在 GitHub Release notes
 中；生成方式见 `RELEASING.md`。
+
+## 反馈与贡献
+
+- **Bug 与功能建议**：[GitHub Issues](https://github.com/BioAIEvolu/aios-plugin-forma/issues/new/choose)（已提供 Bug / Feature 模板）
+- **使用问题与讨论**：[Discussions](https://github.com/BioAIEvolu/aios-plugin-forma/discussions)
+- **贡献指南**：[CONTRIBUTING.md](CONTRIBUTING.md)
+- 提交日志、截图或示例前请删除 token、密钥、私人路径和个人数据。
 
 ## 验证
 
